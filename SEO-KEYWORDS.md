@@ -75,7 +75,7 @@ Method: SERP and competitor review (UptimeRobot, Better Stack, Pingdom, HetrixTo
 - Home page gained a FAQ and a "more than a ping" section linking to the new pages.
 
 ## Needs you
-1. Site URL defaults to https://pingpilott.vercel.app in production; set `NEXT_PUBLIC_SITE_URL` only if you move to a custom domain.
+1. Site URL defaults to https://pingpilot2.onrender.com in production; set `NEXT_PUBLIC_SITE_URL` only if you move to a custom domain.
 2. Submit the sitemap in Google Search Console (the verification file is already in `public/`).
 3. Add real social proof (reviews, customer count) before adding `aggregateRating`; do not fabricate it.
 4. Still open: Better Stack / Freshping alternative pages (needs verified competitor facts), `/ssl-certificate-monitoring` and `/api-monitoring` landing pages, more Tier 4 posts.
